@@ -8,8 +8,6 @@ Builders Live is a live multiplayer web app for a room full of people. Everyone 
 
 It was built for an AWS Student Builder Group meetup. Other community organizers can reuse it for their own non-commercial events.
 
-Off Campus code: `PXKN2X`
-
 Source-available, and open for non-commercial use. Commercial use is not permitted.
 
 ## What it is
@@ -79,8 +77,6 @@ The session token stays in the browser. A reload or a Wi-Fi blip resumes the sam
 - **Layout:** set in `content/event.json` under `roomMap`. It is an illustrative layout, not a surveyed floor plan.
 - **Check-in:** self-reported. One person per seat. You can move.
 - **Wi-Fi demo:** the optional toggle is client-side only. It is labelled "Demo, simulated data, not a live Wi-Fi scan".
-
-Off Campus code: `PXKN2X`
 
 ## Host guide
 
